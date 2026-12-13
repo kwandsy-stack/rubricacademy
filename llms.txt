@@ -60,6 +60,9 @@
 
 ## 글 (블로그·학부모 소식지)
 
+- [목동 초등·중등 글쓰기 반별 시간표 (12월)](https://kwandsy-stack.github.io/rubricacademy/posts/timetable-2026-12.html) (2026. 12. 13.): 수요일 전국단위 온라인 정규반, 금·토·일 목동 현강 초등·중등 정규반, 일요일 탐구보고서·수행평가 생기부 관리반의 요일·시간·대상 학년 안내입니다.
+- [목동 사고력·독서·글쓰기 학원, 부모님들이 자주 묻는 질문](https://kwandsy-stack.github.io/rubricacademy/posts/parent-faq.html) (2026. 12. 13.): 어떤 곳인지, 융합 주제, 글쓰기를 어려워하는 아이, 학년과 교습비, 신입생 <철학> 수업과 체험, 온라인반, 수행평가·고입에 관한 질문과 답입니다.
+- [학생 글은 이렇게 달라집니다 | 첫 원고에서 마지막 원고까지](https://kwandsy-stack.github.io/rubricacademy/posts/writing-growth-2026.html) (2026. 12. 13.): 12월 <물질: 화학> 수업에서 초6과 중1 학생의 글이 원장님의 질문 댓글을 받고 어떻게 자랐는지 처음 쓴 글과 이어 쓴 글로 보여 줍니다.
 - [목동 초등·중등 글쓰기 | 생각은 많은데 글로 못 쓰는 아이, 무엇부터 도와야 할까](https://kwandsy-stack.github.io/rubricacademy/posts/writing-help-2026.html) (2026. 12. 10.): 생각을 머릿속에서 완성한 뒤 쓰려다 막히는 아이들에게, 쓰면서 생각하고 본 것·짐작·질문으로 나누어 쓰는 루브릭의 실제 지도법을 소개합니다.
 - [목동 초등 글쓰기 12월 <물질: 화학> | 오늘 쓴 물건 중에 화학이랑 관련된 게 뭐야?](https://kwandsy-stack.github.io/rubricacademy/posts/chem-review-2026.html) (2026. 12. 07.): 계란·패딩·휴대폰 등 일상 물건에서 화학을 발견하는 12월 첫 수업 후기와 필독서 3권, 중학생 기말고사 내신 대비 글쓰기(틀문안틀) 안내입니다.
 - [AI 시대 수행평가, 채점 기준을 다 맞춘 글은 좋은 글일까요?](https://kwandsy-stack.github.io/rubricacademy/posts/ai-rubric-2026.html) (2026. 12. 07.): 수행평가 채점 기준표(루브릭)를 AI에 넣어 모범답안을 뽑는 현실 속에서, AI가 쓴 글에는 없고 내 글에만 있는 경험과 질문의 가치를 짚습니다.
