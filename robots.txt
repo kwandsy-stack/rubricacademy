@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kwandsy-stack.github.io/rubricacademy/sitemap.xml
+Sitemap: https://rubricacademy.kr/sitemap.xml
