@@ -227,7 +227,7 @@
           "name": "학교 수행평가나 특목고·자사고 입시에도 도움이 되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "2026년 10월부터 다음 학기 전과목(예체능 제외) 수행평가 문항과 평가 기준(루브릭)을 분석해 학년별 맞춤 학습지로 연계하고 있습니다. 또한 탐구보고서·수행평가 생기부 관리반을 운영하며 민사고, 하나고, 이화여고, 한예종 융합영재원, 꿈의학교 등의 합격 실적을 보유하고 있습니다."
+            "text": "2026년 10월 1차 Upgrade로 다음 학기 전과목(예체능 제외) 수행평가 문항과 평가 기준(루브릭)을 분석해 학년별 맞춤 학습지로 연계했고, 12월 2차 Upgrade부터는 아이의 생활문에서 뽑은 질문과 지난 피드백 개선점을 루브릭에 반영한 개인 맞춤 학습지로 운영하고 있습니다. 또한 탐구보고서·수행평가 생기부 관리반을 운영하며 민사고, 하나고, 이화여고, 한예종 융합영재원, 꿈의학교 등의 합격 실적을 보유하고 있습니다."
           }
         }
       ]
@@ -550,26 +550,50 @@
           </div>
         </div>
 
-        <!-- 2026년 10월 수업 Upgrade 배너 -->
-        <div class="bg-paper rounded-2xl p-6 sm:p-7 border border-ink/10">
-          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-            <div class="space-y-2 max-w-3xl">
+        <!-- 2026년 10월(1차) · 12월(2차) 수업 Upgrade 배너 -->
+        <div class="grid md:grid-cols-2 gap-5">
+          <div class="bg-paper rounded-2xl p-6 sm:p-7 border border-ink/10 flex flex-col justify-between gap-5">
+            <div class="space-y-2">
               <div class="inline-flex items-center gap-1.5 text-xs font-bold text-sage">
                 <i data-lucide="sparkles" class="w-4 h-4"></i>
-                <span>2026년 10월 수업 Upgrade 핵심</span>
+                <span>2026년 10월 · 1차 수업 Upgrade</span>
               </div>
               <h3 class="font-editorial text-lg sm:text-xl font-bold text-ink">
-                다음 학기 전과목(예체능 제외) 수행평가 연계 &amp; 학년별 맞춤 학습지
+                다음 학기 전과목(예체능 제외) 수행평가 연계 · 학년별 맞춤 학습지
               </h3>
               <p class="text-sm text-ink/80 leading-relaxed">
                 학교 시험의 논서술 비중 확대(예: 신목중 중1 중간고사 100% 논서술)에 맞춰, 교육청과 학교가 공개한 전 과목 수행평가 문항 및 평가 기준(루브릭)을 분석해 학년별 맞춤 학습지(예: 초6은 중1 1학기 수행평가 연계)로 반영합니다. 중등반은 4번째 수업에서 독서록 제출용 글쓰기를 반드시 마무리하며, 내신 대비 시 교과서를 자기 말로 해설하고 오답을 분석하는 '틀문안틀' 글쓰기를 병행합니다.
               </p>
             </div>
-            <button type="button" data-open-post="upgrade-2026"
-                    class="open-post-btn shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-white border border-ink/15 text-sm font-semibold text-ink hover:border-sage hover:text-sage transition-colors">
-              <span>Upgrade 공지 자세히 보기</span>
-              <i data-lucide="arrow-right" class="w-4 h-4"></i>
-            </button>
+            <div>
+              <button type="button" data-open-post="upgrade-2026"
+                      class="open-post-btn inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-white border border-ink/15 text-sm font-semibold text-ink hover:border-sage hover:text-sage transition-colors">
+                <span>10월 1차 Upgrade 공지 보기</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-sage/25 shadow-sm flex flex-col justify-between gap-5">
+            <div class="space-y-2">
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-sage-soft text-xs font-bold text-sage">
+                <i data-lucide="sparkles" class="w-4 h-4"></i>
+                <span>2026년 12월 · 2차 수업 Upgrade</span>
+              </div>
+              <h3 class="font-editorial text-lg sm:text-xl font-bold text-ink">
+                생활문 질문 · 피드백 루브릭 연계, 개인 맞춤 학습지
+              </h3>
+              <p class="text-sm text-ink/80 leading-relaxed">
+                10월 학년별 맞춤 학습지(1차 Upgrade)에 이어, 12월 두 번째 수업부터 아이 한 명 한 명을 위한 <strong>개인 맞춤 학습지</strong>로 나아갔습니다. 학습지의 주제 탐구 질문 가운데 두세 가지를 아이가 첫 수업에 직접 쓴 생활문에서 뽑고, 모든 질문에 평가 기준이자 성취 기준인 루브릭을 제시합니다. 아이 글 피드백에 담긴 개선점까지 이 루브릭에 포함해, 피드백이 다음 학습지의 기준이 되도록 연결합니다.
+              </p>
+            </div>
+            <div>
+              <button type="button" data-open-post="ai-questions-2026"
+                      class="open-post-btn inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-sage-soft border border-sage/25 text-sm font-semibold text-sage hover:border-sage transition-colors">
+                <span>12월 2차 Upgrade 소식 보기</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
           </div>
         </div>
       </div>
@@ -1597,7 +1621,7 @@
             <i data-lucide="chevron-down" class="faq-icon w-4 h-4 text-ink/60 shrink-0 transition-transform "></i>
           </button>
           <div class="faq-panel px-5 sm:px-6 pb-5 text-sm text-ink/80 leading-relaxed hidden">
-            2026년 10월부터 다음 학기 전과목(예체능 제외) 수행평가 문항과 평가 기준(루브릭)을 분석해 학년별 맞춤 학습지로 연계하고 있습니다. 또한 탐구보고서·수행평가 생기부 관리반을 운영하며 민사고, 하나고, 이화여고, 한예종 융합영재원, 꿈의학교 등의 합격 실적을 보유하고 있습니다.
+            2026년 10월 1차 Upgrade로 다음 학기 전과목(예체능 제외) 수행평가 문항과 평가 기준(루브릭)을 분석해 학년별 맞춤 학습지로 연계했고, 12월 2차 Upgrade부터는 아이의 생활문에서 뽑은 질문과 지난 피드백 개선점을 루브릭에 반영한 개인 맞춤 학습지로 운영하고 있습니다. 또한 탐구보고서·수행평가 생기부 관리반을 운영하며 민사고, 하나고, 이화여고, 한예종 융합영재원, 꿈의학교 등의 합격 실적을 보유하고 있습니다.
           </div>
         </div>
         </div>
@@ -2042,7 +2066,7 @@
       },
       {
         q: '학교 수행평가나 특목고·자사고 입시에도 도움이 되나요?',
-        a: '2026년 10월부터 다음 학기 전과목(예체능 제외) 수행평가 문항과 평가 기준(루브릭)을 분석해 학년별 맞춤 학습지로 연계하고 있습니다. 또한 탐구보고서·수행평가 생기부 관리반을 운영하며 민사고, 하나고, 이화여고, 한예종 융합영재원, 꿈의학교 등의 합격 실적을 보유하고 있습니다.'
+        a: '2026년 10월 1차 Upgrade로 다음 학기 전과목(예체능 제외) 수행평가 문항과 평가 기준(루브릭)을 분석해 학년별 맞춤 학습지로 연계했고, 12월 2차 Upgrade부터는 아이의 생활문에서 뽑은 질문과 지난 피드백 개선점을 루브릭에 반영한 개인 맞춤 학습지로 운영하고 있습니다. 또한 탐구보고서·수행평가 생기부 관리반을 운영하며 민사고, 하나고, 이화여고, 한예종 융합영재원, 꿈의학교 등의 합격 실적을 보유하고 있습니다.'
       }
     ];
 
