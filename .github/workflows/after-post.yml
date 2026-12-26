@@ -1,0 +1,50 @@
+# 글이 올라올 때마다 저절로 하는 일:
+# 이어서 읽기 링크·사이트맵·RSS를 다시 만들고, 바뀐 주소를 IndexNow로 네이버와 빙에 알린다.
+name: 새 글 뒤처리
+on:
+  push:
+    branches: [main]
+    paths: ['posts/**', 'index.html']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: after-post
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 바뀐 글 목록 만들기
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            git -c core.quotepath=off diff --name-only --diff-filter=AM "$BEFORE" HEAD -- index.html 'posts/*.html' > /tmp/changed.txt
+          else
+            : > /tmp/changed.txt
+          fi
+          cat /tmp/changed.txt
+      - name: 이어서 읽기·사이트맵·RSS 다시 만들기
+        run: python3 .github/scripts/refresh.py . "$(TZ=Asia/Seoul date +%F)" /tmp/changed.txt
+      - name: 바뀐 것이 있으면 저장하고 홈페이지에 반영하기
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add posts sitemap.xml rss.xml
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "자동: 이어서 읽기·사이트맵·RSS 갱신"
+            git push || { git pull --rebase && git push; }
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "반영 요청 실패: 다음 올리기 때 함께 반영됨"
+          fi
+      - name: 네이버와 빙에 새 주소 알리기
+        run: |
+          sleep 120
+          python3 .github/scripts/indexnow.py /tmp/changed.txt
