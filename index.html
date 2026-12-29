@@ -1034,7 +1034,7 @@
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
             <div>
               <h3 class="font-editorial text-lg sm:text-xl font-bold text-ink">주간 시간표 및 1월 빈자리 현황</h3>
-              <p class="text-xs text-ink/65 mt-1">12월 28일 기준 빈자리 정보이며, 실시간 잔여석은 상담 예약 또는 등록 양식에서 확인해 주세요.</p>
+              <p class="text-xs text-ink/65 mt-1">12월 29일 기준 빈자리 정보이며, 실시간 잔여석은 상담 예약 또는 등록 양식에서 확인해 주세요.</p>
             </div>
             <div class="flex flex-wrap gap-2">
               <div class="inline-flex flex-wrap gap-1.5" role="group" aria-label="요일 필터">
@@ -1080,7 +1080,7 @@
           <div class="rounded-xl p-4 bg-ivory border border-ink/10 flex flex-col justify-between gap-2.5">
             <div class="flex items-center justify-between gap-2">
               <span class="text-xs font-bold text-ink">금요일 18:00 – 19:50</span>
-              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sage-soft text-sage">1명 가능</span>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800">대기 가능</span>
             </div>
             <div>
               <div class="font-bold text-sm text-ink">초3·4 정규 입문반</div>
@@ -1090,7 +1090,7 @@
           <div class="rounded-xl p-4 bg-ivory border border-ink/10 flex flex-col justify-between gap-2.5">
             <div class="flex items-center justify-between gap-2">
               <span class="text-xs font-bold text-ink">토요일 10:30 – 12:20</span>
-              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sage-soft text-sage">3명 가능</span>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sage-soft text-sage">2명 가능</span>
             </div>
             <div>
               <div class="font-bold text-sm text-ink">초5·6·중1 정규반</div>
@@ -1130,7 +1130,7 @@
           <div class="rounded-xl p-4 bg-ivory border border-ink/10 flex flex-col justify-between gap-2.5">
             <div class="flex items-center justify-between gap-2">
               <span class="text-xs font-bold text-ink">토요일 19:00 – 20:50</span>
-              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sage-soft text-sage">4명 가능</span>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sage-soft text-sage">3명 가능</span>
             </div>
             <div>
               <div class="font-bold text-sm text-ink">초6·중1·2 정규반</div>
@@ -1150,7 +1150,7 @@
           <div class="rounded-xl p-4 bg-ivory border border-ink/10 flex flex-col justify-between gap-2.5">
             <div class="flex items-center justify-between gap-2">
               <span class="text-xs font-bold text-ink">일요일 12:00 – 13:50</span>
-              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sage-soft text-sage">5명 가능</span>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sage-soft text-sage">4명 가능</span>
             </div>
             <div>
               <div class="font-bold text-sm text-ink">탐구보고서·수행평가 생기부 관리반</div>
@@ -1897,14 +1897,14 @@
     const SCHEDULE_DATA = [
       { day: '수요일', time: '19:00 – 20:50', className: '전국/해외 온라인 정규반', target: '초등·중등 (무학년)', tags: ['초등', '중등', '온라인'], status: '모집 중', statusType: 'open', note: 'Zoom · Google Classroom' },
       { day: '금요일', time: '16:00 – 17:50', className: '초5·6 정규반', target: '초5·6', tags: ['초등'], status: '3명 가능', statusType: 'open', note: '목동 현강' },
-      { day: '금요일', time: '18:00 – 19:50', className: '초3·4 정규 입문반', target: '초3·4', tags: ['초등'], status: '1명 가능', statusType: 'open', note: '목동 현강' },
-      { day: '토요일', time: '10:30 – 12:20', className: '초5·6·중1 정규반', target: '초5·6·중1', tags: ['초등', '중등'], status: '3명 가능', statusType: 'open', note: '목동 현강' },
+      { day: '금요일', time: '18:00 – 19:50', className: '초3·4 정규 입문반', target: '초3·4', tags: ['초등'], status: '대기 가능', statusType: 'wait', note: '목동 현강' },
+      { day: '토요일', time: '10:30 – 12:20', className: '초5·6·중1 정규반', target: '초5·6·중1', tags: ['초등', '중등'], status: '2명 가능', statusType: 'open', note: '목동 현강' },
       { day: '토요일', time: '13:00 – 14:50', className: '초5·6·중1 정규반', target: '초5·6·중1', tags: ['초등', '중등'], status: '3명 가능', statusType: 'open', note: '목동 현강' },
       { day: '토요일', time: '15:00 – 16:50', className: '초6·중1·2 정규반', target: '초6·중1·2', tags: ['초등', '중등'], status: '4명 가능', statusType: 'open', note: '목동 현강' },
       { day: '토요일', time: '17:00 – 18:50', className: '중1·2·3 정규반', target: '중1·2·3', tags: ['중등'], status: '1명 가능', statusType: 'open', note: '목동 현강' },
-      { day: '토요일', time: '19:00 – 20:50', className: '초6·중1·2 정규반', target: '초6·중1·2', tags: ['초등', '중등'], status: '4명 가능', statusType: 'open', note: '목동 현강' },
+      { day: '토요일', time: '19:00 – 20:50', className: '초6·중1·2 정규반', target: '초6·중1·2', tags: ['초등', '중등'], status: '3명 가능', statusType: 'open', note: '목동 현강' },
       { day: '일요일', time: '10:00 – 11:50', className: '중1·2·3 정규반', target: '중1·2·3', tags: ['중등'], status: '대기 가능', statusType: 'wait', note: '목동 현강' },
-      { day: '일요일', time: '12:00 – 13:50', className: '탐구보고서·수행평가 생기부 관리반', target: '중등·고등', tags: ['중등', '탐구'], status: '5명 가능', statusType: 'open', note: '개별 연구 · 수시 합류' },
+      { day: '일요일', time: '12:00 – 13:50', className: '탐구보고서·수행평가 생기부 관리반', target: '중등·고등', tags: ['중등', '탐구'], status: '4명 가능', statusType: 'open', note: '개별 연구 · 수시 합류' },
       { day: '일요일', time: '14:00 – 15:50', className: '탐구보고서·수행평가 생기부 관리반', target: '중등·고등', tags: ['중등', '탐구'], status: '대기 가능', statusType: 'wait', note: '개별 연구 · 수시 합류' },
       { day: '일요일', time: '16:00 – 17:50', className: '탐구보고서·수행평가 생기부 관리반', target: '중등·고등', tags: ['중등', '탐구'], status: '5명 가능', statusType: 'open', note: '개별 연구 · 수시 합류' }
     ];
